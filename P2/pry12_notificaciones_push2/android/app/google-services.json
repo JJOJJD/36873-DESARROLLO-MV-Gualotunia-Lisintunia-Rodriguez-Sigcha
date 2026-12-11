@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "277278167299",
+    "project_id": "appmoviles-f9767",
+    "storage_bucket": "appmoviles-f9767.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:277278167299:android:fe58ab0f7be02a849d1936",
+        "android_client_info": {
+          "package_name": "com.example.pry12_notificaciones_push2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBPWX-y9uTODmY6Bo0M7HlCSMN_7-Bhep8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
